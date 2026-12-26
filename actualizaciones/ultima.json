@@ -1,13 +1,12 @@
 {
-  "version": "7.13",
-  "fecha": "6 de noviembre de 2026",
-  "titulo": "Los años que se pagan, son los que duran",
+  "version": "7.15",
+  "fecha": "4 de diciembre de 2026",
+  "titulo": "Cierre de caja con diferencias",
   "notas": [
-    "UN SOLO CÓDIGO PARA LOS AÑOS QUE SE PAGUEN. Hasta ahora, al negocio que pagaba tres años había que darle TRES códigos, uno por año, y él tenía que guardarlos y teclearlos los tres. Ahora se le da uno solo y vale los tres años. Si ya tienes códigos sueltos entregados, siguen valiendo exactamente igual: cada uno da su año, y tres tecleados uno por uno vencen el mismo día que uno de tres años. No se rompe nada de lo ya vendido.",
-    "Y LA LICENCIA DE VARIOS AÑOS VENCÍA AL AÑO. El programa guardaba cuándo empezaba la licencia pero no cuántos años se habían pagado, así que la cuenta del vencimiento siempre sumaba uno. Un negocio que pagó tres años se habría quedado sin programa dos años antes de tiempo, con los códigos ya usados. No le alcanzó a pasar a nadie: se encontró midiendo, antes de que ninguna tienda pagara más de un año.",
-    "LOS AÑOS AHORA SE ENCADENAN, NO SE PISAN. Si renuevas antes de que se te venza, el año nuevo empieza donde termina el que tenías, no el día que tecleas el código. Antes perdías los días que te faltaban. Si ya se te había vencido, empieza hoy, que es lo justo."
+    "El cierre muestra el efectivo esperado y guarda el motivo y el responsable de cualquier diferencia.",
+    "El corte conserva el desglose del cierre y separa los pagos con tarjeta del efectivo del cajón."
   ],
-  "tamano": 47907696,
-  "sha256": "3c54b56f10cb21e10e25d6438941db95c66055905a351c3109993ead6ccb35f6",
-  "url": "https://github.com/robertrojas09/rewords/releases/download/v7.13/Rewords_7.13.rwup"
+  "tamano": 47910697,
+  "sha256": "184f9a256266bdab467210f58dd6c024b6d10076a60c1785788ab47c35f90d49",
+  "url": "https://github.com/robertrojas09/rewords/releases/download/v7.15/Rewords_7.15.rwup"
 }
