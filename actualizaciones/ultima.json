@@ -1,20 +1,16 @@
 {
-  "version": "7.16",
+  "version": "7.17",
   "fecha": "27 de diciembre de 2026",
-  "titulo": "El programa se acomoda a tu giro, y tus equipos se revisan",
+  "titulo": "Ves lo que llevas mientras escoges, y vuelven las tarjetas en el celular",
   "notas": [
-    "Giro nuevo: refaccionaria, autopartes o llantera. Prende el crédito para los talleres que pagan a fin de mes y los apartados para la pieza que se encarga.",
-    "La primera vez que abres el programa te pregunta a qué te dedicas y se acomoda solo a tu giro.",
-    "Las mesas ya no vienen prendidas de fábrica. A quien ya las usa no se le quitan.",
-    "Al cambiar el giro, el menú se actualiza al instante, sin cerrar y volver a abrir.",
-    "El cajón de dinero se abre solo al cobrar en efectivo: en el mostrador, en las mesas, en los apartados y al recibir abonos. Con pago mixto también se abre si una parte fue en efectivo. Se prende y se prueba en Tus equipos.",
-    "Pantalla nueva: Tus equipos. Revisa qué impresora va a usar Windows y si está sin papel o fuera de línea, y te deja probar el lector de códigos, el de tarjetas NFC y el cajón.",
-    "En El ticket ya puedes imprimir una muestra en papel, con tus datos y tus ajustes, aunque todavía no los guardes.",
-    "Al corregir el nombre del negocio, también cambia al instante el que sale en la barra de arriba de la ventana.",
-    "El menú de la izquierda es más corto: hay pantallas que ahora van dentro de Inventario y de Reporte del mes. Con ese menú puesto ya no sale el renglón de Todos los menús.",
-    "Si a la computadora le falta WebView2, el componente de Windows que dibuja la pantalla, Rewords se abre en Edge o en Chrome. Si aun así la pantalla no se puede dibujar bien, aparece un aviso que explica qué instalar. Tus datos no se pierden."
+    "En la venta, mientras buscas y escoges productos, abajo se ve lo último que agregaste, cuántos llevas y el total. Tócalo para ver la lista completa, corregir cantidades o cobrar, sin subir.",
+    "Las tarjetas de los socios se vuelven a publicar en internet. Desde la 7.15 las nuevas no abrían en el celular y las demás ya no se actualizaban.",
+    "La tarjeta del socio ahora se publica cifrada: sólo se abre con su código QR, su chip NFC o la dirección que tú le mandas. Las que ya repartiste siguen igual hasta que las renueves o las edites; después hay que compartir el código nuevo.",
+    "Verificar GitHub ya no marca como faltantes las tarjetas que sí están publicadas.",
+    "Al leer la tarjeta de un socio en la caja, su tarjeta se ve aunque no haya internet.",
+    "Si la impresora de tickets no responde, Tus equipos te dice qué revisar y en qué orden."
   ],
-  "tamano": 47937978,
-  "sha256": "1032951559a56ee2c2f5b734dfcc337bba387ee34dbbebc29ade194469c3e0fb",
-  "url": "https://github.com/robertrojas09/rewords/releases/download/v7.16/Rewords_7.16.rwup"
+  "tamano": 47942910,
+  "sha256": "72c8ddbbd8cdfcdf331143f9915334ad9c5a613e0a6c355acc2d211e19e5f410",
+  "url": "https://github.com/robertrojas09/rewords/releases/download/v7.17/Rewords_7.17.rwup"
 }
