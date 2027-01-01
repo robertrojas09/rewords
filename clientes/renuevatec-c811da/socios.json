@@ -1,6 +1,6 @@
 {
  "version": 1,
- "periodo": "2026-12",
+ "periodo": "2027-01",
  "socios": {
   "1": {
    "aportes": {
@@ -90,7 +90,7 @@
   },
   "7": {
    "aportes": {
-    "1": 350.0
+    "1": 0.0
    },
    "puntos": {
     "1": 210
@@ -103,5 +103,5 @@
    "foto_url": "/fotos_socios/007_16de65cc56aa.jpg"
   }
  },
- "actualizado": "2026-12-31 23:50:04"
+ "actualizado": "2027-01-01 00:20:05"
 }
